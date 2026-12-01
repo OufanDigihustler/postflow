@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -60,7 +59,7 @@
         // 1. KONFIGURASI SUPABASE (Ganti dengan kredensial asli proyek Anda)
         // =========================================================================
         const SUPABASE_URL = 'https://ivauuvhuqyjefjnyvldy.supabase.co';
-        const SUPABASE_ANON_KEY = 'Ejx1bQlbPAOWKRb-IpRyGw_tvbLWLfA';
+        const SUPABASE_ANON_KEY = 'sb_publishable_Ejx1bQlbPAOWKRb-IpRyGw_tvbLWLfA';
 
         let supabaseClient = null;
         let isSupabaseConfigured = false;
@@ -73,7 +72,7 @@
                 !SUPABASE_URL.includes('https://ivauuvhuqyjefjnyvldy.supabase.co') &&
                 typeof SUPABASE_ANON_KEY === 'string' &&
                 SUPABASE_ANON_KEY.length > 20 &&
-                !SUPABASE_ANON_KEY.includes('Ejx1bQlbPAOWKRb-IpRyGw_tvbLWLfA')
+                !SUPABASE_ANON_KEY.includes('sb_publishable_Ejx1bQlbPAOWKRb-IpRyGw_tvbLWLfA')
             ) {
                 supabaseClient = window.supabase.createClient(SUPABASE_URL.trim(), SUPABASE_ANON_KEY.trim());
                 isSupabaseConfigured = true;
@@ -1677,4 +1676,3 @@
     </script>
 </body>
 </html>
-```
